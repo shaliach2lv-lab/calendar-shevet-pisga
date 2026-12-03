@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-19T19:21:13Z",
+  "generatedAt": "2026-12-03T18:32:48Z",
   "generator": "admin-ui",
   "timezone": "America/Los_Angeles",
   "legacyDtstamp": "20260831T000000Z",
@@ -1428,8 +1428,8 @@
         "en": null
       },
       "allDay": false,
-      "start": "2026-12-06T17:00:00",
-      "end": "2026-12-06T19:00:00",
+      "start": "2026-12-06T15:00:00",
+      "end": "2026-12-06T18:30:00",
       "timezone": "America/Los_Angeles",
       "recurrence": null,
       "category": null,
@@ -1439,12 +1439,12 @@
       "notes": null,
       "publications": {
         "pisga": {
-          "he": true,
-          "en": true
+          "he": false,
+          "en": false
         },
         "tet": {
-          "he": true,
-          "en": true
+          "he": false,
+          "en": false
         },
         "shchavag": {
           "he": true,
@@ -1465,9 +1465,9 @@
           }
         }
       },
-      "sequence": 1,
+      "sequence": 2,
       "createdAt": "2026-09-05T04:43:40Z",
-      "updatedAt": "2026-11-17T01:14:25Z",
+      "updatedAt": "2026-12-03T18:31:35Z",
       "updatedBy": "admin-ui"
     },
     {
@@ -1750,7 +1750,7 @@
       "recurrence": null,
       "category": null,
       "color": null,
-      "status": "published",
+      "status": "archived",
       "link": null,
       "notes": null,
       "publications": {
@@ -1763,10 +1763,10 @@
         "shchavag": "shchavag-032@shaliach2lv-lab.github.io"
       },
       "overrides": {},
-      "sequence": 0,
+      "sequence": 1,
       "createdAt": "2026-09-05T04:43:40Z",
-      "updatedAt": "2026-09-05T04:43:40Z",
-      "updatedBy": "migration"
+      "updatedAt": "2026-12-03T18:30:54Z",
+      "updatedBy": "admin-ui"
     },
     {
       "id": "evt_0041",
@@ -1789,7 +1789,7 @@
       "recurrence": null,
       "category": null,
       "color": null,
-      "status": "published",
+      "status": "archived",
       "link": null,
       "notes": null,
       "publications": {
@@ -1807,10 +1807,10 @@
         "tet": "tet-017@shaliach2lv-lab.github.io"
       },
       "overrides": {},
-      "sequence": 0,
+      "sequence": 1,
       "createdAt": "2026-09-05T04:43:40Z",
-      "updatedAt": "2026-09-05T04:43:40Z",
-      "updatedBy": "migration"
+      "updatedAt": "2026-12-03T18:30:57Z",
+      "updatedBy": "admin-ui"
     },
     {
       "id": "evt_0042",
@@ -1942,8 +1942,8 @@
     {
       "id": "evt_0045",
       "title": {
-        "he": "אין פעולה",
-        "en": "No peula"
+        "he": "פעולה רגילה",
+        "en": "Peula"
       },
       "description": {
         "he": null,
@@ -1953,9 +1953,9 @@
         "he": null,
         "en": null
       },
-      "allDay": true,
-      "start": "2027-01-03",
-      "end": "2027-01-04",
+      "allDay": false,
+      "start": "2027-01-03T14:00:00",
+      "end": "2027-01-03T16:00:00",
       "timezone": "America/Los_Angeles",
       "recurrence": null,
       "category": null,
@@ -1982,11 +1982,16 @@
         "tet": "tet-019@shaliach2lv-lab.github.io",
         "shchavag": "shchavag-036@shaliach2lv-lab.github.io"
       },
-      "overrides": {},
-      "sequence": 0,
+      "overrides": {
+        "shchavag": {
+          "start": "2027-01-03T13:00:00",
+          "end": "2027-01-03T16:30:00"
+        }
+      },
+      "sequence": 1,
       "createdAt": "2026-09-05T04:43:40Z",
-      "updatedAt": "2026-09-05T04:43:40Z",
-      "updatedBy": "migration"
+      "updatedAt": "2026-12-03T18:32:39Z",
+      "updatedBy": "admin-ui"
     },
     {
       "id": "evt_0046",
