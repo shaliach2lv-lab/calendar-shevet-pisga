@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T20:11:22Z",
+  "generatedAt": "2026-12-11T21:45:51Z",
   "generator": "admin-ui",
   "timezone": "America/Los_Angeles",
   "legacyDtstamp": "20260831T000000Z",
@@ -2055,8 +2055,8 @@
         "en": null
       },
       "allDay": true,
-      "start": "2027-01-09",
-      "end": "2027-01-10",
+      "start": "2027-01-30",
+      "end": "2027-01-31",
       "timezone": "America/Los_Angeles",
       "recurrence": null,
       "category": null,
@@ -2084,10 +2084,10 @@
         "shchavag": "shchavag-038@shaliach2lv-lab.github.io"
       },
       "overrides": {},
-      "sequence": 0,
+      "sequence": 1,
       "createdAt": "2026-09-05T04:43:40Z",
-      "updatedAt": "2026-09-05T04:43:40Z",
-      "updatedBy": "migration"
+      "updatedAt": "2026-12-11T21:45:22Z",
+      "updatedBy": "admin-ui"
     },
     {
       "id": "evt_0048",
@@ -4699,11 +4699,60 @@
       "createdAt": "2026-11-18T22:56:07Z",
       "updatedAt": "2026-11-19T19:20:46Z",
       "updatedBy": "admin-ui"
+    },
+    {
+      "id": "evt_0108",
+      "title": {
+        "he": "",
+        "en": ""
+      },
+      "description": {
+        "he": null,
+        "en": null
+      },
+      "location": {
+        "he": null,
+        "en": null
+      },
+      "allDay": false,
+      "start": "2027-01-30T14:00:00",
+      "end": "2027-01-30T16:00:00",
+      "timezone": "America/Los_Angeles",
+      "recurrence": null,
+      "category": null,
+      "color": null,
+      "status": "archived",
+      "link": null,
+      "notes": null,
+      "publications": {
+        "pisga": {
+          "he": true,
+          "en": true
+        },
+        "tet": {
+          "he": true,
+          "en": true
+        },
+        "shchavag": {
+          "he": true,
+          "en": true
+        }
+      },
+      "uids": {
+        "pisga": "pisga-044@shaliach2lv-lab.github.io",
+        "tet": "tet-050@shaliach2lv-lab.github.io",
+        "shchavag": "shchavag-088@shaliach2lv-lab.github.io"
+      },
+      "overrides": {},
+      "sequence": 1,
+      "createdAt": "2026-12-11T21:45:17Z",
+      "updatedAt": "2026-12-11T21:45:26Z",
+      "updatedBy": "admin-ui"
     }
   ],
   "uidCounters": {
-    "pisga": 43,
-    "tet": 49,
-    "shchavag": 87
+    "pisga": 44,
+    "tet": 50,
+    "shchavag": 88
   }
 }
