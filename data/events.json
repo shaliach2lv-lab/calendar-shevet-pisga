@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T21:45:51Z",
+  "generatedAt": "2026-12-29T18:45:15Z",
   "generator": "admin-ui",
   "timezone": "America/Los_Angeles",
   "legacyDtstamp": "20260831T000000Z",
@@ -4666,8 +4666,8 @@
         "en": null
       },
       "allDay": true,
-      "start": "2027-01-08",
-      "end": "2027-01-10",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
       "timezone": "America/Los_Angeles",
       "recurrence": null,
       "category": null,
@@ -4695,9 +4695,9 @@
         "shchavag": "shchavag-087@shaliach2lv-lab.github.io"
       },
       "overrides": {},
-      "sequence": 2,
+      "sequence": 3,
       "createdAt": "2026-11-18T22:56:07Z",
-      "updatedAt": "2026-11-19T19:20:46Z",
+      "updatedAt": "2026-12-29T18:43:13Z",
       "updatedBy": "admin-ui"
     },
     {
